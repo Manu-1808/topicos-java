@@ -1,0 +1,12 @@
+# Compilados
+*.class
+bin/
+out/
+target/
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
